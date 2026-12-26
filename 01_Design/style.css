@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 8%;
+    background-color: aqua;
+    box-shadow: 0 2px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 1.8rem;
+    
+}
+
+.navbar a{
+
+}
+
+main{
+    flex: 1;
+}
+
+.hero{
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1{
+    margin-bottom: 1rem;
+}
+
+.hero p{
+    max-width: 600px;
+    margin: 0 auo 2rem auto;
+}
+
+.hero button{
+    padding: 14px 32px;
+    background-color: aquamarine;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px;
+     transition: all 0.3s ease;
+}
+
+.hero button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+}
+.hero p {
+  
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+}
+
+.about {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 50px 40px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #1e293b;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .navbar ul {
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .about {
+    margin: 40px 20px;
+    padding: 30px 20px;
+  }
+
+
+}
